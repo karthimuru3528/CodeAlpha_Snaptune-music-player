@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SnapTune | Music Player</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <div class="player-container">
+
+        <!-- Header -->
+        <header class="app-header">
+
+            <div class="brand">
+                <div class="brand-icon">♫</div>
+                <h1>Snap<span>Tune</span></h1>
+            </div>
+
+            <p>Your Music, Your Mood</p>
+
+            <div class="header-line"></div>
+
+        </header>
+
+        <!-- Main Player -->
+        <main class="player">
+
+            <div class="now-playing">
+                <span class="live-dot"></span>
+                NOW PLAYING
+            </div>
+
+            <!-- Album Cover -->
+            <div class="cover-wrapper">
+                <img
+                    id="cover"
+                    src="images/cover1.jpg"
+                    alt="Album Cover"
+                    class="cover"
+                >
+            </div>
+
+            <!-- Song Details -->
+            <div class="song-details">
+                <h2 id="song-title">Ala Bolelo</h2>
+                <p id="artist">Anirudh</p>
+            </div>
+
+            <audio id="audio" preload="metadata"></audio>
+
+            <!-- Progress -->
+            <div class="progress-container">
+
+                <span id="current-time">0:00</span>
+
+                <input
+                    type="range"
+                    id="progress"
+                    min="0"
+                    max="100"
+                    value="0"
+                    aria-label="Song progress"
+                >
+
+                <span id="duration">0:00</span>
+
+            </div>
+
+            <!-- Playback Controls -->
+            <div class="controls">
+
+                <button id="prev" class="control-btn"
+                        aria-label="Previous song">⏮</button>
+
+                <button id="play" class="play-btn"
+                        aria-label="Play">▶</button>
+
+                <button id="next" class="control-btn"
+                        aria-label="Next song">⏭</button>
+
+            </div>
+
+            <!-- Volume -->
+            <div class="volume-container">
+
+                <span>🔊</span>
+                <label for="volume">Volume</label>
+
+                <input
+                    type="range"
+                    id="volume"
+                    min="0"
+                    max="1"
+                    step="0.01"
+                    value="0.7"
+                >
+
+            </div>
+
+            <!-- Autoplay -->
+            <div class="extra-controls">
+
+                <button id="autoplay" class="autoplay-btn active">
+                    ↻ Autoplay: ON
+                </button>
+
+            </div>
+
+            <!-- Music Library -->
+            <section class="playlist-section">
+
+                <div class="playlist-heading">
+                    <h3>♫ Music Library</h3>
+                    <span id="song-count">3 Songs</span>
+                </div>
+
+                <!-- Search -->
+                <div class="search-container">
+
+                    <span class="search-icon">⌕</span>
+
+                    <input
+                        type="search"
+                        id="search-input"
+                        placeholder="Search songs or artists..."
+                        autocomplete="off"
+                        aria-label="Search songs or artists"
+                    >
+
+                    <button id="clear-search"
+                            class="clear-search"
+                            aria-label="Clear search"
+                            hidden>
+                        ✕
+                    </button>
+
+                </div>
+
+                <!-- Library Filters -->
+                <div class="filter-buttons">
+
+                    <button class="filter-btn active"
+                            data-filter="all">
+                        All Songs
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="favorites">
+                        ♥ Favourites
+                    </button>
+
+                </div>
+
+                <!-- Dynamic Playlist -->
+                <ul id="playlist" aria-label="Song playlist"></ul>
+
+                <p id="empty-message" hidden>
+                    No songs found. Try another search!
+                </p>
+
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <p>Made with <span>♥</span> using HTML, CSS & JavaScript</p>
+            <p class="footer-brand">© 2026 SnapTune</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
