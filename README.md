@@ -48,7 +48,7 @@ Follow these steps to run SnapTune locally.
 1. Clone this repository:
 
    
-   git clone 
+   git clone https://github.com/karthimuru3528/CodeAlpha_Snaptune-music-player.git
    
 
 2. Open the project folder:
