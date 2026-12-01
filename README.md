@@ -81,7 +81,7 @@ Add your project screenshots here:
 
 ## 🌐 Live Demo
 
-[View Live Demo]()
+[View Live Demo]( https://karthimuru3528.github.io/CodeAlpha_Snaptune-music-player/)
 
 ## 📌 Project Information
 
