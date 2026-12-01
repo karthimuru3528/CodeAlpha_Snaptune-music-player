@@ -73,15 +73,15 @@ Follow these steps to run SnapTune locally.
 
 ## 📸 Screenshots
 
-Add your project screenshots here:
-
-
 ![SnapTune Music Player](screenshots/snaptune.png)
 
-
-## 🌐 Live Demo
+## Website Link
 
 [View Live Demo]( https://karthimuru3528.github.io/CodeAlpha_Snaptune-music-player/)
+
+## Demo Video
+
+[Demo Video](https://github.com/user-attachments/assets/1e4810f2-7441-460a-987f-f943e4522b24)
 
 ## 📌 Project Information
 
