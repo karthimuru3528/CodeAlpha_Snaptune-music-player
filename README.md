@@ -53,9 +53,9 @@ Follow these steps to run SnapTune locally.
 
 2. Open the project folder:
 
-   ```bash
+   
    cd SnapTune
-   ```
+   
 
 3. Make sure your music files and album cover images are placed in the correct folders.
 
@@ -75,13 +75,13 @@ Follow these steps to run SnapTune locally.
 
 Add your project screenshots here:
 
-```markdown
-![SnapTune Music Player](screenshots/snaptune-preview.png)
-```
+
+![SnapTune Music Player](screenshots/snaptune.png)
+
 
 ## 🌐 Live Demo
 
-[View Live Demo](YOUR_LIVE_DEMO_LINK)
+[View Live Demo]()
 
 ## 📌 Project Information
 
@@ -95,9 +95,10 @@ Add your project screenshots here:
 
 ## 👨‍💻 Developer
 
-**Your Name**
+**Karthikeyan M**
+2nd year AIDS Student
 
-- GitHub: [Your GitHub Profile](YOUR_GITHUB_PROFILE_LINK)
+- GitHub: [Your GitHub Profile](https://github.com/karthimuru3528)
 
 ---
 
